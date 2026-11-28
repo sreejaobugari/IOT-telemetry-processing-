@@ -1,0 +1,47 @@
+2025-11-01 13:00:01 | INFO | Pipeline Started
+
+2025-11-01 13:00:01 | INFO | Source File = telemetry.csv
+
+2025-11-01 13:00:02 | INFO | Total Records Received = 45
+
+2025-11-01 13:00:02 | INFO | Valid Records = 40
+
+2025-11-01 13:00:02 | INFO | Invalid Records = 4
+
+2025-11-01 13:00:03 | INFO | Late Events Identified = 1
+
+2025-11-01 13:00:03 | INFO | Late Events Stored In late_events.csv
+
+2025-11-01 13:00:04 | INFO | Hourly Aggregation Output = hourly_energy_usage.csv
+
+2025-11-01 13:00:05 | INFO | Anomaly Detection Completed
+
+2025-11-01 13:00:05 | INFO | Anomalies Found = 2
+
+2025-11-01 13:00:06 | INFO | Data Quality Report Generated
+
+2025-11-01 13:00:06 | INFO | Pipeline Execution Completed Successfully2026-11-28 10:19:53,716 | INFO | Pipeline Started
+2026-11-28 10:19:53,717 | INFO | Total Records Received = 44
+2026-11-28 10:19:53,717 | INFO | Valid Records = 40
+2026-11-28 10:19:53,717 | INFO | Invalid Records = 4
+2026-11-28 10:19:53,717 | INFO | Late Events Identified = 29
+2026-11-28 10:19:53,717 | INFO | Anomalies Found = 1
+2026-11-28 10:19:53,717 | INFO | Pipeline Execution Completed Successfully
+2026-11-28 10:21:03,553 | INFO | Pipeline Started
+2026-11-28 10:21:03,553 | INFO | Valid Records = 40
+2026-11-28 10:21:03,553 | INFO | Invalid Records = 4
+2026-11-28 10:21:03,553 | INFO | Late Events = 29
+2026-11-28 10:21:03,553 | INFO | Anomalies Found = 1
+2026-11-28 10:21:03,553 | INFO | Pipeline Execution Completed Successfully
+2026-11-28 10:21:44,668 | INFO | Pipeline Started
+2026-11-28 10:21:44,669 | INFO | Valid Records = 40
+2026-11-28 10:21:44,669 | INFO | Invalid Records = 4
+2026-11-28 10:21:44,669 | INFO | Late Events = 29
+2026-11-28 10:21:44,669 | INFO | Anomalies Found = 1
+2026-11-28 10:21:44,669 | INFO | Pipeline Execution Completed Successfully
+2026-11-28 11:37:48,278 | INFO | Pipeline Started
+2026-11-28 11:37:48,278 | INFO | Valid Records = 41
+2026-11-28 11:37:48,278 | INFO | Invalid Records = 4
+2026-11-28 11:37:48,278 | INFO | Late Events = 1
+2026-11-28 11:37:48,278 | INFO | Anomalies Found = 4
+2026-11-28 11:37:48,278 | INFO | Pipeline Execution Completed Successfully

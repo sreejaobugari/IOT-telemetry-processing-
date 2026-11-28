@@ -1,0 +1,5 @@
+device_id,timestamp,building_id,floor,energy_consumption,temperature,humidity
+DEVX01,2025-11-01 13:00:00,B001,1,22,24,45
+DEV041,,B002,1,25,25,46
+,2025-11-01 13:10:00,B001,2,24,22,43
+DEV042,,B003,1,27,25,48
